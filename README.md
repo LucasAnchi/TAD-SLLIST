@@ -1,29 +1,42 @@
-Nome: (seu nome)
-Curso:
-Disciplina:
 
-Ambiente de execução:
-Linux (Fedora)
-Compilador: gcc
+## Autores
 
-Comando de compilação:
-gcc *.c -o tad
+- [@LucasAnchi](https://github.com/LucasAnchi)
 
-Execução:
-./tad
 
-Descrição:
+# TAD SLLIST
+
 Implementação de uma Lista Simplesmente Encadeada (SLList) utilizando TAD.
 O tipo escolhido foi "Aluno" com campos:
 - nome (char[30])
 - matrícula (int)
 - nota (float)
 
-Operações implementadas:
-- criar coleção
-- inserir elemento
-- remover elemento
-- consultar elemento
-- listar elementos
-- esvaziar coleção
-- destruir coleção (somente se vazia)
+
+
+
+## Rodando localmente
+
+Clone o projeto
+
+```bash
+  git clone https://github.com/LucasAnchi/TAD-SLLIST.git
+```
+
+Entre no diretório do projeto
+
+```bash
+  cd TAD-SLLIST
+```
+
+Compile
+
+```bash
+  gcc *.c -o tad
+```
+Rode o executavel
+
+```bash
+  ./tad
+```
+
